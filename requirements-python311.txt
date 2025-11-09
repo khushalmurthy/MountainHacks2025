@@ -1,0 +1,19 @@
+# Requirements for Python 3.11 or 3.12 (recommended for full functionality)
+# Use this file if you're using Python 3.11 or 3.12
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+mediapipe>=0.10.8
+open3d>=0.18.0
+Pillow>=10.0.0
+scipy>=1.11.0
+scikit-image>=0.22.0
+trimesh>=3.23.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+aiofiles>=23.2.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
